@@ -3,7 +3,15 @@
 **Live demo:** https://chandrasen74.github.io/Happy-Childrens-Day/  
 **Repository:** https://github.com/Chandrasen74/Happy-Childrens-Day
 
+![Demo GIF of Happy-Childrens-Day](demo.gif)
+
+<details>
+<summary>Static screenshot</summary>
+
 ![Screenshot of Happy-Childrens-Day](screenshot.png)
+
+
+</details>
 
 ## Overview
 `Happy-Childrens-Day` is a HTML/CSS/JavaScript project.
